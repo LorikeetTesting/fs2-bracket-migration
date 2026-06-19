@@ -10,7 +10,7 @@ To run the migration using the local Scalafix rule:
 sbt "bracketScalafix2_12 / scalafix BracketMigration"
 ```
 
-To run the migration using the Lorikeet rule:
+To run the migration using the Lorikeet rule (Lorikeet must me available, e.g. published locally):
 
 ```
 sbt "bracketLorikeet2_12 / scalafix MetaRule"
